@@ -1,0 +1,59 @@
+# Builds Nuvio Custom for Windows from the official Nuvio and custom.jar, and tests it on a real Windows. Runs for every change of the
+# "windows" branch. With a line "release v1.0.29" in the file publish.txt it also adds the two Windows files to that release.
+name: Windows
+on:
+  push:
+    branches: [windows]
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Unpack
+        shell: bash
+        run: unzip -oq kit.zip
+      - name: Build
+        shell: pwsh
+        run: |
+          python -m pip install --quiet pillow websocket-client imageio-ffmpeg
+          python build.py C:\w
+          if ($LASTEXITCODE) { exit 1 }
+          curl.exe -sSL -o C:\w\MicrosoftEdgeWebview2Setup.exe "https://go.microsoft.com/fwlink/p/?LinkId=2124703"
+          if ((Get-AuthenticodeSignature C:\w\MicrosoftEdgeWebview2Setup.exe).Status -ne "Valid") { throw "not Microsoft's file" }
+          $env:NUVIO_VERSION = Get-Content C:\w\version.txt; $env:NUVIO_WORK = "C:\w"
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          & $iscc /Q setup.iss
+          if ($LASTEXITCODE) { exit 1 }
+          Get-ChildItem C:\w\out | Select-Object Length, Name
+          Get-ChildItem C:\w\out -Recurse -Include *.exe, *.nuviowin | Get-FileHash | Select-Object Hash, Path | Format-List
+          Copy-Item C:\w\out C:\keep -Recurse
+      - name: Test
+        id: test
+        shell: pwsh
+        run: python test/test.py C:\w
+      - name: Show the results
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p /c/r && cd /c/r && git init -q && cp -r /c/w/results/. . 2>/dev/null || true
+          cp /c/keep/first.json . 2>/dev/null || true
+          (cd /c/keep && sha256sum *.exe *.nuviowin && ls -l) > files.txt 2>/dev/null || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Test of ${GITHUB_SHA}" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/windows-results
+      - name: Add to the release
+        if: success()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(sed -n 's/^release //p' publish.txt 2>/dev/null | tr -d '\r')
+          [ -n "$tag" ] || { echo "nothing to publish"; exit 0; }
+          [ "v$(cat /c/w/version.txt)" = "$tag" ] || { echo "publish.txt names another version"; exit 1; }
+          gh release upload "$tag" /c/keep/Nuvio-Custom-Windows-Setup.exe /c/keep/*.nuviowin --clobber --repo "${{ github.repository }}"
