@@ -16,8 +16,10 @@ jobs:
         with:
           python-version: "3.13"
       - name: Unpack
-        shell: bash
-        run: unzip -oq kit.zip
+        shell: pwsh
+        run: |
+          python -m zipfile -e kit.zip .
+          if ($LASTEXITCODE) { exit 1 }
       - name: Build
         shell: pwsh
         run: |
