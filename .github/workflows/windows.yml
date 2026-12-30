@@ -55,7 +55,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tag=$(sed -n 's/^release //p' publish.txt 2>/dev/null | tr -d '\r')
+          [ -f publish.txt ] || { echo "nothing to publish"; exit 0; }
+          tag=$(sed -n 's/^release //p' publish.txt | tr -d '\r')
           [ -n "$tag" ] || { echo "nothing to publish"; exit 0; }
           [ "v$(cat /c/w/version.txt)" = "$tag" ] || { echo "publish.txt names another version"; exit 1; }
           gh release upload "$tag" /c/keep/Nuvio-Custom-Windows-Setup.exe /c/keep/*.nuviowin --clobber --repo "${{ github.repository }}"
