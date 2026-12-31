@@ -1,1 +1,1 @@
-release v1.0.38
+release v1.0.39
