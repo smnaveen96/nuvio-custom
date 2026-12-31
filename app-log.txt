@@ -1,0 +1,44 @@
+Info: (ControllerInput) XInput loaded (xinput1_4)
+Info: (Supabase-Core) SupabaseClient created! Please report any bugs you find.
+Info: (WatchedRepository) Watched publish source=NUVIO_SYNC provider=nuvio items=0 keys=0 fullyWatchedSeries=0 isLoaded=true hasLoadedRemote=false itemKeys=[] fullyWatchedKeys=[]
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See <link> for further details.
+Info: (Supabase-Auth) Loading session from storage...
+Info: (Supabase-Auth) No session found in storage.
+Debug: (SimklDiag) snapshot stage=cache-load initialized=false entries=0 movies=0 shows=0 anime=0 completedMovies=0 completedSeries=0 aggregateWatchedEntries=0 aggregateWatchedEpisodes=0 episodeRows=0 exactWatchedEpisodeRows=0 playbackMovies=0 playbackEpisodes=0 missingCanonicalIds=0 hasWatermark=false hasLastChecked=false
+Debug: (WatchProgressRepository) Loaded watch progress for profile 1: entries=1 deltaInitialized=false cursor=0 lastPush=0
+Debug: (AddonRepository) initialize() — loading local addons for profile 1
+Debug: (AddonRepository) initialize() — local addon count: 8
+Info: (WatchedRepository) Watched source activation unchanged source=NUVIO_SYNC generation=1 items=0 loaded=true
+Info: (WatchedRepository) Watched source activation unchanged source=NUVIO_SYNC generation=1 items=0 loaded=true
+Info: (WatchedRepository) Watched refresh request profile=1 requestedSource=NUVIO_SYNC effectiveSource=NUVIO_SYNC forceSnapshot=true profileGeneration=1 sourceGeneration=1
+Info: (WatchedRepository) Watched publish source=NUVIO_SYNC provider=nuvio items=0 keys=0 fullyWatchedSeries=0 isLoaded=true hasLoadedRemote=true itemKeys=[] fullyWatchedKeys=[]
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Raw payload length=5870, first 500 chars: {"meta":{"id":"tt38773219","type":"movie","name":"Ebenezer","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come forc
+Debug: (MetaDetailsRepo) Raw payload length=14505, first 500 chars: {"meta":{"id":"tt35685457","type":"series","name":"Tantara","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.","genres":["Drama"],"cast":[
+Debug: (MetaDetailsRepo) Raw payload length=6052, first 500 chars: {"meta":{"id":"tt34206385","type":"movie","name":"Primetime","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into 
+Debug: (MetaDetailsRepo) Raw payload length=7594, first 500 chars: {"meta":{"id":"tt32375763","type":"series","name":"12 12 12","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a 
+Debug: (MetaDetailsRepo) Parsed meta: type=movie, name=Primetime, videos=0
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Parsed meta: type=movie, name=Ebenezer, videos=0
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Parsed meta: type=series, name=12 12 12, videos=8
+Debug: (MetaDetailsRepo) First video: id=tt32375763:1:1 title=I'm Robbing the House on Christmas Eve While the Family's at Mass s=1 e=1 embeddedStreams=0
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Parsed meta: type=series, name=Tantara, videos=22
+Debug: (MetaDetailsRepo) First video: id=tt35685457:1:1 title=Once Upon a Time in Haju (1) s=1 e=1 embeddedStreams=0
+Debug: (MetaDetailsRepo) Fetching meta from: <link>
+Debug: (MetaDetailsRepo) Raw payload length=8376, first 500 chars: {"meta":{"id":"tt26598805","type":"series","name":"Nocturne","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his pr
+Debug: (MetaDetailsRepo) Raw payload length=14247, first 500 chars: {"meta":{"id":"tt5332206","type":"series","name":"Signal","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.","genres":["Crime","Mystery","Sci-Fi & Fantasy","Dra
+Debug: (MetaDetailsRepo) Raw payload length=5939, first 500 chars: {"meta":{"id":"tt38686316","type":"movie","name":"Ghost Soldier","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves int
+Debug: (MetaDetailsRepo) Raw payload length=6039, first 500 chars: {"meta":{"id":"tt35538033","type":"movie","name":"Resident Evil","poster":"<link>","posterShape":"poster","background":"<link>","logo":"<link>","description":"Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.","genres":["Horror","Science Fictio
+Debug: (MetaDetailsRepo) Parsed meta: type=movie, name=Ghost Soldier, videos=0
+Debug: (MetaDetailsRepo) Parsed meta: type=series, name=Nocturne, videos=10
+Debug: (MetaDetailsRepo) First video: id=tt26598805:1:1 title=Lazarus, Come Forth! s=1 e=1 embeddedStreams=0
+Debug: (MetaDetailsRepo) Parsed meta: type=movie, name=Resident Evil, videos=0
+Debug: (MetaDetailsRepo) Parsed meta: type=series, name=Signal, videos=24
+Debug: (MetaDetailsRepo) First video: id=tt5332206:1:1 title=You're Doomed s=1 e=1 embeddedStreams=0

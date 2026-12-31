@@ -1,0 +1,458 @@
+ok      Python with Telegram's parts starts and reaches the internet safely  (1.46.0 9e0cc173 3.13.12 200)
+ok      the Telegram part answers
+ok      it finds the films  (2)
+ok      it stays while the app is open
+ok      it ends when the app is gone, even after a crash
+ok      a Telegram sign-in is saved and can be deleted again  (made True gone True left ['library.json', 'settings.json'] )
+ok      the setup installs  (13 s, code 0)
+ok      it is in the Start menu and on the desktop
+ok      the app opens  (7 s, 1040x744 scale 1.0 state 6)
+ok      the first screen comes
+ok      the sign-in page has Forgot password
+tap Continue Without Account at 802,631
+ok      Home shows films
+48,14 129x20 v99.0.0 • 7.0 MB
+48,36 103x18 Update available
+834,14 40x40 * Release notes
+882,14 78x40 * Update
+968,14 40x40 * Close
+0,68 1024x637 South Park
+28,288 559x313 * Series | Comedy | 1997 | TV-MA | ONGOING | 8.7 | EN | Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado. | South Park | IMDb
+28,553 107x48 * Play
+147,553 113x48 * More info
+948,100 48x48 * Fullscreen
+906,535 40x40 * Previous title
+956,535 40x40 * Next title
+28,658 928x23 * Tamil
+964,653 32x32 * View All
+28,695 288x187 * New Series
+326,695 288x187 * New Movies
+624,695 288x187 * Trending
+922,695 288x187 * On JioHotstar
+
+import re
+tap Search at 472,133
+tap Library at 520,133
+tap Settings at 616,133
+tap System at 148,560
+48,14 129x20 v99.0.0 • 7.0 MB
+48,36 103x18 Update available
+834,14 40x40 * Release notes
+882,14 78x40 * Update
+968,14 40x40 * Close
+24,180 232x48 Settings
+12,261 256x56 * You
+12,321 256x56 * Look
+12,381 256x56 * Media
+12,441 256x56 * Services
+12,501 256x56 * System
+320,180 93x33 System
+320,231 664x56 * Search settings... | []
+320,305 664x74 * Check for updates | You have Nuvio Custom 1.0.39. New versions of Nuvio come this way too.
+320,380 664x74 * Clear cache | Using 23 MB. Your sign-ins and library stay.
+320,455 664x74 * Advanced | Startup and profile behavior.
+320,530 664x74 * About | App info, updates, and acknowledgements
+340,682 624x18 Made with ❤️ by Tapframe and friends
+340,700 624x18 Nuvio Custom 1.0.39
+tap Look at 148,380
+tap Services at 148,500
+tap You at 148,320
+ok      the Settings menu opens the page that was clicked last
+ok      the profile picture comes after Telegram
+tap Telegram at 568,133
+ok      Telegram's page lists the films
+262,28 500x649 * Telegram
+498,48 110x38 * Edit chats
+618,51 32x32 * T
+660,49 36x36 * Telegram settings
+706,49 36x36 * Close
+282,100 100x38 * All chats
+384,100 96x38 * Test Group
+501,100 98x38 * Test Bot
+282,152 460x126 * His Girl Friday 1940 720p.mkv | 81 MB  ·  Tamil  ·  Test Group
+297,227 74x36 * Play
+377,227 108x36 * Download
+282,288 460x126 * Night of the Living Dead (1968) 720p [Tamil + English].mkv | 148 MB  ·  Tamil, English  ·  Test Group
+297,363 74x36 * Play
+377,363 108x36 * Download
+282,424 460x126 * The Stranger 1946 720p.mkv | 98 MB  ·  zip  ·  Tamil, English  ·  Test Group
+297,499 74x36 * Play
+377,499 108x36 * Download
+282,613 460x44 * Film to look for, or a Telegram link | []
+703,618 34x34 * Search
+48,14 129x20 v99.0.0 • 7.0 MB
+48,36 103x18 Update available
+834,14 40x40 * Release notes
+882,14 78x40 * Update
+968,14 40x40 * Close
+24,180 232x48 Settings
+12,261 256x56 * You
+12,321 256x56 * Look
+12,381 256x56 * Media
+12,441 256x56 * Services
+12,501 256x56 * System
+320,180 47x33 You
+320,231 664x56 * Search settings... | []
+320,305 664x74 * Account | Account and sync status
+320,380 664x74 * Switch Profile | Change to a different profile.
+320,455 664x74 * Watch party | Join friends with a party code
+340,607 624x18 Made with ❤️ by Tapframe and friends
+340,625 624x18 Nuvio Custom 1.0.39
+340,643 624x18 Version 0.1.45-beta (45)
+340,661 624x18 Based on Nuvio 1.1.0-beta.10
+tap Night of the Living Dead (1968) 720p [Ta at 520,382
+ok      a film from Telegram plays  (2.0 s, {"p":542,"d":180023,"l":false})
+ok      the news shows once during a film
+page: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0 1024x705
+
+# In the player: subtitles, small pictures on the timeline, full screen, and back.
+tracks: {"a":2,"s":1}
+ok      small pictures show on the timeline
+None | English | English 14 | Arabic 4 | Bulgarian 2 | Bengali | Bosnian 3 | Catalan | Czech 18 | Danish 4 | German 3 | Greek 4 | Spanish 25 | Basque 3 | Persian 2 | Finnish 2 | French 16 | Hebrew | Croatian 3 | Hungarian 2 | Indonesian | Italian 7 | Japanese 2 | Korean | Latvian | Macedonian | Dutch | Norwegian | Polish 2 | Portuguese (Portugal) 7 | Portuguese (Brazil) 17 | Romanian 9 | Russian | Sinhala | Slovak | Slovenian | Unknown | Unknown 2 | Serbian 5 | Swedish 3 | Turkish 7 | Ukrainian | Vietnamese 2 | Chinese
+ok      no subtitles after a click on None
+ok      one click turns on the subtitle in the file
+ok      the outline switch changes the outline
+ok      the outline gets thicker
+
+# A film in a zip of three parts plays, and can be moved through.
+ok
+ok
+tap Telegram at 568,133
+ok
+262,28 500x649 * Telegram
+498,48 110x38 * Edit chats
+618,51 32x32 * T
+660,49 36x36 * Telegram settings
+706,49 36x36 * Close
+282,100 100x38 * All chats
+384,100 96x38 * Test Group
+501,100 98x38 * Test Bot
+282,152 460x126 * His Girl Friday 1940 720p.mkv | 81 MB  ·  Tamil  ·  Test Group
+297,227 74x36 * Play
+377,227 108x36 * Download
+282,288 460x126 * Night of the Living Dead (1968) 720p [Tamil + English].mkv | 148 MB  ·  Tamil, English  ·  Test Group
+297,363 74x36 * Play
+377,363 108x36 * Download
+282,424 460x126 * The Stranger 1946 720p.mkv | 98 MB  ·  zip  ·  Tamil, English  ·  Test Group
+297,499 74x36 * Play
+377,499 108x36 * Download
+282,613 460x44 * Film to look for, or a Telegram link | []
+703,618 34x34 * Search
+48,14 129x20 v99.0.0 • 7.0 MB
+48,36 103x18 Update available
+834,14 40x40 * Release notes
+882,14 78x40 * Update
+968,14 40x40 * Close
+24,180 232x48 Settings
+12,261 256x56 * You
+12,321 256x56 * Look
+12,381 256x56 * Media
+12,441 256x56 * Services
+12,501 256x56 * System
+320,180 47x33 You
+320,231 664x56 * Search settings... | []
+320,305 664x74 * Account | Account and sync status
+320,380 664x74 * Switch Profile | Change to a different profile.
+320,455 664x74 * Watch party | Join friends with a party code
+340,607 624x18 Made with ❤️ by Tapframe and friends
+340,625 624x18 Nuvio Custom 1.0.39
+340,643 624x18 Version 0.1.45-beta (45)
+340,661 624x18 Based on Nuvio 1.1.0-beta.10
+tap The Stranger 1946 720p.mkv | 98 MB  ·  z at 520,518
+ok
+ok      a film in a cut zip plays  ({"p":958,"d":120024})
+ok      and from its last part  (96458)
+ok      back from the film
+ok      the news is back after the film
+
+# The order of Home: a row is taken with the mouse and dropped at the top.
+tap Settings at 148,235
+ok
+tap Media at 148,440
+ok
+tap Content & Discovery | Manage addons and  at 660,373
+ok
+tap Catalogs | Choose, rename, and reorder t at 660,705
+ok
+ok      the order of Home is shown  (['Tamil', 'TV Channels & Serials', 'Languages', 'Trending Movies - Movies', 'Trending Series - Series', 'Top Lists', 'Best Series'])
+ok      a row dragged to the top is first  (['Languages', 'Tamil', 'TV Channels & Serials', 'Trending Movies - Movies', 'Trending Series - Series', 'Top Lists', 'Best Series'])
+
+# Taking the add-ons to another computer.
+tap Settings at 148,235
+ok
+tap Media at 148,440
+ok
+tap Content & Discovery | Manage addons and  at 660,373
+ok
+tap Addons | Install, remove, refresh, and s at 660,452
+ok
+ok      the list of add-ons is copied  (7)
+tap Addon URL | [] at 660,477
+ok
+ok
+ok
+tap Install Addon at 660,549
+ok
+ok      pasting what is here already changes nothing
+
+# Live TV: no button without an add-on for it. A pretend one on this computer then has one match and one channel.
+ok      no Live button without live TV
+tap Addon URL | [] at 660,477
+ok
+ok
+ok
+tap Install Addon at 660,549
+ok
+tap Done at 520,420
+ok
+ok      the message about the add-on closes
+ok      the Live button comes with live TV
+
+# Back leads to the tab before, forward returns.
+ok      the mouse goes back and forward through the tabs  (['Settings', 'Search', 'Library', 'Home', 'Library', 'Search'])
+
+# An own list from the Library, and a film into another one from its own page.
+tap Library at 487,133
+ok
+tap New list | Group films your way at 104,459
+ok
+ok
+ok
+ok
+ok
+ok      a new list opens ready to be filled
+ok
+ok
+tap Inception | 2010 | Add Inception at 520,261
+ok
+ok      a film goes in from inside the list
+tap Close at 756,137
+ok
+ok
+ok
+ok      the Library shows the list
+ok
+ok
+tap Home at 391,133
+tap More info at 211,608
+ok
+tap Add to a list at 516,691
+ok
+ok
+tap Make a new list: “Test List” | Make a ne at 520,522
+ok
+ok      a film goes into a new list
+tap Close at 756,138
+ok
+ok
+ok
+
+# The Live page, back to Home, and no live TV among the films there.
+ok
+ok
+tap Live at 650,133
+ok
+48,14 129x20 v99.0.0 • 7.0 MB
+48,36 103x18 Update available
+834,14 40x40 * Release notes
+882,14 78x40 * Update
+968,14 40x40 * Close
+32,104 40x40 * Back
+84,100 582x48 Live
+666,100 48x48 * Fullscreen
+716,102 280x44 * Search live TV | []
+28,169 928x23 Live Now
+28,206 288x163 * Reds vs Blues
+28,392 928x23 Channels
+28,429 288x163 * Test Channel One
+359,78 48x48 * Home
+407,78 48x48 * Search
+455,78 48x48 * Library
+503,78 48x48 * Telegram
+551,78 48x48 * Settings
+618,78 48x48 * Live
+ok      the Live page shows the match and the channel
+tap Search live TV | [] at 864,155
+ok
+ok
+ok
+ok      its search finds the channel only
+ok      back leaves the Live page
+ok      Home has films but no live TV
+
+# The code from Telegram: its app is one click away.
+ok
+ok
+tap Telegram at 535,133
+ok
+tap T at 642,98
+ok
+262,28 500x649 * Telegram | Your account
+282,49 36x36 * Back
+496,48 110x38 * Edit chats
+620,54 26x26 * T
+660,49 36x36 * Telegram settings
+706,49 36x36 * Close
+282,134 460x62 * T | Test | In use
+282,210 183x40 * Add another account
+473,210 87x40 * Log out
+48,14 129x20 v99.0.0 • 7.0 MB
+48,36 103x18 Update available
+834,14 40x40 * Release notes
+882,14 78x40 * Update
+968,14 40x40 * Close
+0,68 1024x637 The Hunting Wives
+28,264 559x337 * Series | Drama | 2025 | TV-MA | ONGOING | 6.8 | EN | Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets. | The Hunting Wives | IMDb
+28,553 107x48 * Play
+147,553 113x48 * More info
+948,100 48x48 * Fullscreen
+906,535 40x40 * Previous title
+956,535 40x40 * Next title
+28,662 920x23 Continue Watching
+28,703 346x195 * Night of the Living Dead | 2m left
+0,68 928x23 * Korean
+0
+tap Add another account at 381,261
+ok
+tap Phone number at 588,153
+ok
+ok
+ok
+tap Send me a code at 637,345
+ok
+ok      the code can be looked up in Telegram
+tap Open Telegram at 360,263
+ok
+ok      without Telegram it says so
+262,28 500x649 * Telegram | Type the code | Telegram has sent you a message with a code. Look in the Telegram app on your phone, or open it here. | Telegram is not installed on this PC. The code is on your phone.
+282,49 36x36 * Back
+496,48 110x38 * Edit chats
+620,54 26x26 * T
+660,49 36x36 * Telegram settings
+706,49 36x36 * Close
+282,264 460x44 * Code | []
+282,322 226x40 * Start again
+516,322 226x40 * Sign in
+48,14 129x20 v99.0.0 • 7.0 MB
+48,36 103x18 Update available
+834,14 40x40 * Release notes
+882,14 78x40 * Update
+968,14 40x40 * Close
+0,68 1024x637 Forgotten Island
+28,264 559x337 * Movie | Animation | 1h 49m | 2026 | PG | RELEASED | 7.3 | EN | Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever. | Forgotten Island | IMDb
+28,553 107x48 * Play
+147,553
+
+# Opened twice: only one stays.
+ok      opening it again shows the same window  (2, before 2)
+
+# The update inside the app.
+not found: Settings
+not found: System
+not found: Check for updates
+8 288x187 * K-Dramas
+0,68 288x187 * Korean Thrillers
+0,68 288x187 * Romance K-Dramas
+28,703 928x23 * Genres
+964,698 32x32 * View All
+28,450 928x23 * Filmmakers’ Favourites
+964,445 32x32 * View All
+28,487 288x187 * Stanley Kubrick’s Favourites
+326,487 288x187 * Quentin Tarantino’s Favourites
+624,487 288x187 * Martin Scorsese’s Favourites
+922,487 288x187 * Christopher Nolan’s Favourites
+28,197 928x23 * Streaming Services
+964,192 32x32 * View All
+28,234 288x187 * Apple TV
+326,234 288x187 * Disney+
+624,234 288x187 * Prime Video
+922,234 288x187 * Netflix
+28,68 288x187 * Underrated Hindi
+326,68 288x187 * Underrated Malayalam
+624,68 288x187 * You Probably Missed These
+922,68 288x187 * Underrated Tamil
+28,68 288x187 * 2D & Hand-Drawn
+326,68 288x187 * 3D
+624,68 288x187 * Oscar Winners & Nominees
+922,68 288x187 * Start Here
+28,701 928x23 * Top 10 Trending Series
+964,696 32x32 * View All
+28,368 928x23 * Top 10 Trending Movies
+964,363 32x32 * View All
+47,405 176x261 * Ebenezer
+252,405 176x261 * Digger
+457,405 176x261 * The Hunger Games: Sunrise on the Reaping
+662,405 176x261 * Dune: Part Three
+867,405 176x261 * Avengers: Doomsday
+28,68 288x187 * Best Picture Winners
+326,68 288x187 * Palme d’Or Winners
+624,68 288x187 * Criterion Collection
+922,68 288x187 * A24
+28,204 928x23 More to Explore
+28,241 288x187 * Critically Acclaimed
+326,241 288x187 * World Cinema
+624,241 288x187 * Family
+922,241 288x187 * Limited Series
+28,457 928x23 My Lists
+28,494 288x187 * Test List
+326,494 288x187 * Weekend
+ok      the app offers the new version
+tap Update at 929,65
+ok      the app closes and opens again by itself  (3 s, [6448, 7932] then [2148])
+ok      the new version is in place, the old one gone  (['C:\\Users\\runneradmin\\AppData\\Local\\Programs\\Nuvio Custom/app\\custom-99.0.0.jar'])
+ok      it stays open
+ok      one Telegram part, a new one  ([1860] then [1524])
+version shown: 340,482 624x18 Nuvio Custom 99.0.0
+
+# Closing leaves nothing behind.
+ok      closing ends everything  ([] [])
+
+# The setup over an existing copy, while it is open.
+ok      the setup installs  (12 s, code 0)
+ok      it is in the Start menu and on the desktop
+ok      the setup replaces an open copy
+ok      and that one opens
+
+# As somebody new, without any Telegram key yet.
+tap Telegram at 535,65
+262,28 500x649 * Telegram | First time here? Get your Telegram key | Telegram gives everyone a free key of their own. You need it once, it takes about 3 minutes, and it is saved only on this PC. | 1 | Sign in on Telegram’s website | 2 | Press Create. The form is filled in for you | 3 | Nuvio saves the key by itself
+706,48 36x36 * Close
+282,336 226x40 * Get my key
+516,336 226x40 * I have a key
+0,0 1024x705 Tantara
+28,196 559x337 * Series | Drama | 50m | 2026 | TV-MA | ENDED | 8.2 | KO | In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory. | Tantara | IMDb
+28,485 107x48 * Play
+147,485 113x48 * More info
+948,32 48x48 * Fullscreen
+906,467 40x40 * Previous title
+956,467 40x40 * Next title
+28,594 920x23 Continue Watching
+28,635 346x195 * Night of the Living Dead | 2m left
+ok      Telegram's part runs
+tap Get my key at 403,387
+ok      the steps to a key open in a window of the app
+tap Get my key at 403,387
+ok      pressed again it stays one window
+ok      the steps to a key are there  (10556)
+ok      closing Nuvio closes that window too
+
+# The whole way to a key, on a practice page instead of Telegram's.
+ok      practice: it begins with the phone number
+#state phone offline=False stuck=False hidden=False site=True {X=491,Y=54,Width=463,Height=581} top=True trouble=
+ok      practice: India is chosen
+ok      practice: then the code
+#state code offline=False stuck=False hidden=False site=True {X=491,Y=54,Width=463,Height=581} top=True trouble=
+#state code offline=False stuck=False hidden=False site=True {X=491,Y=54,Width=463,Height=581} top=True trouble=Invalid confirmation code!
+ok      practice: a wrong code is said
+ok      practice: then the form, filled in
+ok      practice: the rest of the form steps aside
+ok      practice: and comes back when asked
+ok      practice: the key comes out  (True)
+ok      practice: it waits until the key is kept
+ok      practice: and closes by itself  (0)
+
+# Removing it.
+ok      removing takes the program away and keeps the settings
+ok      no broken parts at the end
+
+Everything passed.
